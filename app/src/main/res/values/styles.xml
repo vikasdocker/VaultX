@@ -1,0 +1,6 @@
+<resources>
+    <style name="CalculatorButton" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/button_rounded</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+</resources>
